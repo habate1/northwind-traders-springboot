@@ -22,6 +22,18 @@ public class Product {
     @Column(name = "UnitPrice")
     private BigDecimal price;
 
+    public Long getProductId() {
+        return productId;
+    }
+
+    public void setProductId(Long productId) {
+        this.productId = productId;
+    }
+
+    public void setCategory(Long category) {
+        this.category = category;
+    }
+
     public String getName() {
         return name;
     }
