@@ -36,8 +36,8 @@ public class ProductController {
         return ResponseEntity.noContent().build();
     }
 
-    @PutMapping
-    public Product updateProduct(Long id, Product product) {
+    @PutMapping("/api/products/api/products/{id}")
+    public Product updateProduct(@PathVariable Long id, @RequestBody Product product) {
         return productService.updateProduct(id, product);
     }
 
